@@ -235,14 +235,16 @@ h1 {
 .projects-corner {
   position: absolute;
   left: clamp(24px, 6vw, 84px);
-  bottom: clamp(56px, 7.5vh, 84px);
+  top: 50%;
+  transform: translateY(-50%);
   z-index: 4;
+  max-width: clamp(220px, 24vw, 310px);
   padding-left: 16px;
   border-left: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .projects-label {
-  margin: 0 0 10px;
+  margin: 0 0 14px;
   color: rgba(103, 212, 229, 0.72);
   font-size: 0.7rem;
   font-weight: 700;
@@ -256,20 +258,26 @@ h1 {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  font-size: 0.9rem;
+  gap: 14px;
+  font-size: 0.92rem;
   line-height: 1.4;
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
 }
 
-.project-item,
-.project-group {
+.project-item {
   display: inline-flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 6px;
-  color: rgba(248, 250, 252, 0.72);
+  color: rgba(248, 250, 252, 0.76);
   transition: color 0.18s ease;
+}
+
+.project-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: rgba(248, 250, 252, 0.76);
 }
 
 .project-item:hover {
@@ -295,11 +303,10 @@ h1 {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-left: 4px;
 }
 
 .project-sublink {
-  color: rgba(103, 212, 229, 0.78);
+  color: rgba(103, 212, 229, 0.8);
   font-size: 0.84rem;
   font-weight: 500;
   transition: color 0.18s ease;
@@ -330,7 +337,7 @@ h1 {
   pointer-events: none;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   html,
   body {
     height: auto;
@@ -342,7 +349,8 @@ h1 {
   .projects-corner {
     position: relative;
     left: auto;
-    bottom: auto;
+    top: auto;
+    transform: none;
     max-width: none;
     margin: 0 clamp(24px, 6vw, 84px) 64px;
     padding: 0 0 0 16px;
