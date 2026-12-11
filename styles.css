@@ -327,6 +327,10 @@ h1 {
   left: 0;
   right: 0;
   z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
   padding: 16px clamp(24px, 6vw, 84px) 20px;
   color: rgba(248, 250, 252, 0.78);
   font-size: 0.86rem;
@@ -335,6 +339,34 @@ h1 {
   text-align: center;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
   pointer-events: none;
+}
+
+.footer-social {
+  justify-self: start;
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-left: -8px;
+  border-radius: 50%;
+  color: rgba(248, 250, 252, 0.62);
+  pointer-events: auto;
+  transition: color 0.18s ease, background-color 0.18s ease;
+}
+
+.footer-social:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.footer-social svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+.footer-copy {
+  justify-self: center;
 }
 
 @media (max-width: 1080px) {
