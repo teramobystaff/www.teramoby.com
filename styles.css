@@ -266,18 +266,39 @@ h1 {
 
 .project-item {
   display: inline-flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 6px;
-  color: rgba(248, 250, 252, 0.76);
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(248, 250, 252, 0.78);
   transition: color 0.18s ease;
 }
 
 .project-group {
   display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(248, 250, 252, 0.78);
+}
+
+.project-body {
+  display: flex;
   flex-direction: column;
   gap: 4px;
-  color: rgba(248, 250, 252, 0.76);
+  min-width: 0;
+}
+
+.project-logo {
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 5px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
+.project-logo-light {
+  background: #ffffff;
+  padding: 1px;
 }
 
 .project-item:hover {
@@ -294,6 +315,8 @@ h1 {
 }
 
 .project-arrow {
+  display: inline-block;
+  margin-left: 3px;
   font-size: 0.78rem;
   color: rgba(248, 250, 252, 0.36);
   transition: color 0.18s ease, transform 0.18s ease;
